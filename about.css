@@ -1,0 +1,26 @@
+.bg {
+    background-color: #A52A2A;
+}
+
+.col-11 {
+    background-color: #ffffff;
+    margin-top: 20px;
+
+    font-weight: bold;
+    border-radius: 5px;
+
+}
+.circle{
+    display: flex;
+    flex-direction: row;
+}
+
+@media(max-width:576px){
+    
+}
+
+
+
+
+
+
